@@ -386,7 +386,7 @@
     display: flex;
     justify-content: space-between;
     width: fit-content;
-    flex-wrap: wrap;
+    
 }
 
 .review-item{
@@ -546,4 +546,5 @@ footer .qlinks ul li {
   }
 
     
+
 }
